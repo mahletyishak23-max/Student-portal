@@ -1,1 +1,1 @@
-# my Student-portal information priject
+# my Student-portal information project
